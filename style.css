@@ -1,0 +1,97 @@
+/* Color Palette: Navy, Slate, and White for a Finance feel */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    background-color: #f0f2f5;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+/* Navigation Bar - Fixed at top as requested */
+nav {
+    background-color: #1a2a3a;
+    padding: 1rem;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+/* Header Styling */
+#hero {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+    border-bottom: 5px solid #1a2a3a;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: #1a2a3a;
+}
+
+/* Layout Manipulation using Display: Flex */
+.main-container {
+    display: flex;
+    flex-direction: column; /* Sections stack vertically */
+    align-items: center;
+    padding: 40px 10%;
+}
+
+section {
+    width: 100%;
+    max-width: 800px;
+    margin-bottom: 40px;
+}
+
+h2 {
+    border-bottom: 2px solid #1a2a3a;
+    padding-bottom: 10px;
+}
+
+/* Feature Sections - Cards */
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-left: 5px solid #3498db; /* Accent color */
+}
+
+.item {
+    margin-bottom: 20px;
+}
+
+.date {
+    font-weight: bold;
+    color: #3498db;
+    float: right; /* Basic positioning */
+}
+
+/* Responsive Skills List */
+#skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+}
+
+#skills li {
+    background: #1a2a3a;
+    color: white;
+    margin: 5px;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+}
